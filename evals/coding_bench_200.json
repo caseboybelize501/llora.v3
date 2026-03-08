@@ -1,0 +1,34 @@
+{
+  "test": [
+    {
+      "language": "python",
+      "instruction": "Write a Python function to calculate factorial",
+      "output": "def factorial(n):\n    if n < 0:\n        raise ValueError(\"Factorial is not defined for negative numbers\")\n    if n == 0 or n == 1:\n        return 1\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result",
+      "docstring": "Calculates the factorial of a given number"
+    },
+    {
+      "language": "javascript",
+      "instruction": "Write a JavaScript function to calculate factorial",
+      "output": "function factorial(n) {\n    if (n < 0) {\n        throw new Error(\"Factorial is not defined for negative numbers\");\n    }\n    if (n === 0 || n === 1) {\n        return 1;\n    }\n    let result = 1;\n    for (let i = 2; i <= n; i++) {\n        result *= i;\n    }\n    return result;\n}",
+      "docstring": "Calculates the factorial of a given number"
+    },
+    {
+      "language": "typescript",
+      "instruction": "Write a TypeScript function to calculate factorial",
+      "output": "function factorial(n: number): number {\n    if (n < 0) {\n        throw new Error(\"Factorial is not defined for negative numbers\");\n    }\n    if (n === 0 || n === 1) {\n        return 1;\n    }\n    let result = 1;\n    for (let i = 2; i <= n; i++) {\n        result *= i;\n    }\n    return result;\n}",
+      "docstring": "Calculates the factorial of a given number"
+    },
+    {
+      "language": "go",
+      "instruction": "Write a Go function to calculate factorial",
+      "output": "package main\n\nimport \"fmt\"\n\nfunc factorial(n int) int {\n    if n < 0 {\n        panic(\"Factorial is not defined for negative numbers\")\n    }\n    if n == 0 || n == 1 {\n        return 1\n    }\n    result := 1\n    for i := 2; i <= n; i++ {\n        result *= i\n    }\n    return result\n}\n\nfunc main() {\n    fmt.Println(factorial(5))\n}",
+      "docstring": "Calculates the factorial of a given number"
+    },
+    {
+      "language": "rust",
+      "instruction": "Write a Rust function to calculate factorial",
+      "output": "fn factorial(n: u32) -> u32 {\n    if n < 0 {\n        panic!(\"Factorial is not defined for negative numbers\");\n    }\n    if n == 0 || n == 1 {\n        return 1;\n    }\n    let mut result = 1;\n    for i in 2..=n {\n        result *= i;\n    }\n    result\n}\n\nfn main() {\n    println!(\"{}\", factorial(5));\n}",
+      "docstring": "Calculates the factorial of a given number"
+    }
+  ]
+}
